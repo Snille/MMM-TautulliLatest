@@ -45,7 +45,7 @@ To update the module:
 ```bash
 cd ~/MagicMirror/modules/MMM-TautulliLatest
 git pull
-npm install
+npm ci --omit=dev
 ```
 
 ## Example configuration
